@@ -271,7 +271,7 @@ Decide generated systems' execution order.
 
 **Note:** While generated `Event`s can technically be used for game logic, we recommend using [[reactive systems|Systems#reactivesystem]] for that instead.
 
-## Cleanup (Asset Store only)
+## Cleanup
 
 There are currently two options:
 - CleanupMode.DestroyEntity
